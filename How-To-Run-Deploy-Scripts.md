@@ -1,4 +1,4 @@
-# How To Run Deploy Scripts 
+### Steps
 
 1. Fund wallet with AETH
 2. Run `export WALLET=<private key>`
